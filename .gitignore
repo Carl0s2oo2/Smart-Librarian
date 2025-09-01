@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Environment variables / secrets
+.env
+
+# OS / editor specific
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter / notebooks (if any)
+.ipynb_checkpoints/
+
+# Data / temp files
+*.log
+*.sqlite
+*.db
+*.tmp
+
